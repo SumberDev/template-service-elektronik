@@ -1,0 +1,862 @@
+{
+	"brand": {
+		"name": "Hasan Elektronik",
+		"short": "Hasan",
+		"rest": "Elektronik"
+	},
+	"meta": {
+		"description": "Hasan Elektronik: servis TV, rice cooker, setrika, speaker, dan kipas angin di Ngagel, Surabaya. Cek gratis, biaya disetujui dulu, garansi 1 bulan."
+	},
+	"lang": {
+		"short": "ID",
+		"switch": "Ganti bahasa ke English",
+		"id": "Bahasa Indonesia",
+		"en": "English"
+	},
+	"theme": {
+		"toDark": "Aktifkan mode gelap",
+		"toLight": "Aktifkan mode terang",
+		"system": "Ikuti sistem",
+		"light": "Terang",
+		"dark": "Gelap"
+	},
+	"a11y": {
+		"skipToContent": "Lewati ke konten utama",
+		"toggleSidebar": "Buka atau tutup menu samping",
+		"closeMenu": "Tutup menu",
+		"sidebar": "Menu samping",
+		"mainNav": "Navigasi utama",
+		"breadcrumb": "Jejak halaman",
+		"notifications": "Notifikasi"
+	},
+	"navbar": {
+		"profile": "Profil saya",
+		"logout": "Keluar"
+	},
+	"action": {
+		"save": "Simpan",
+		"cancel": "Batal",
+		"close": "Tutup",
+		"edit": "Ubah",
+		"delete": "Hapus"
+	},
+	"toast": {
+		"added": "Data baru ditambahkan.",
+		"updated": "Data berhasil diperbarui.",
+		"deleted": "Data berhasil dihapus."
+	},
+	"validation": {
+		"required": "Wajib diisi.",
+		"email": "Masukkan alamat email yang valid.",
+		"phone": "Masukkan nomor HP yang valid, mulai dengan 08.",
+		"minPassword": "Minimal {min} karakter.",
+		"agree": "Centang dulu persetujuan ini.",
+		"name": "Nama minimal 3 huruf.",
+		"number": "Masukkan angka 0 atau lebih."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Kata sandi",
+		"showPassword": "Tampilkan kata sandi",
+		"hidePassword": "Sembunyikan kata sandi",
+		"name": "Nama",
+		"phone": "Nomor HP"
+	},
+	"table": {
+		"search": "Cari...",
+		"empty": "Tidak ada data yang cocok.",
+		"showing": "Menampilkan {from}-{to} dari {total}",
+		"prev": "Halaman sebelumnya",
+		"next": "Halaman berikutnya",
+		"pagination": "Navigasi halaman tabel",
+		"actions": "Aksi"
+	},
+	"error": {
+		"notFound": "Halaman tidak ditemukan",
+		"description": "Halaman yang Anda cari tidak ada atau sudah pindah.",
+		"home": "Ke website"
+	},
+	"sidebar": {
+		"tag": "Panel admin",
+		"site": "Lihat website"
+	},
+	"nav": {
+		"dashboard": "Papan antrean",
+		"intake": "Barang masuk",
+		"repairs": "Status perbaikan",
+		"parts": "Stok komponen",
+		"callouts": "Servis panggilan",
+		"notes": "Nota dan garansi"
+	},
+	"device": {
+		"tv": "TV",
+		"ricecooker": "Rice cooker",
+		"setrika": "Setrika",
+		"speaker": "Speaker",
+		"kipas": "Kipas angin"
+	},
+	"approval": {
+		"approved": "Disetujui",
+		"waiting": "Menunggu persetujuan",
+		"rejected": "Ditolak"
+	},
+	"status": {
+		"diterima": "Diterima",
+		"diperiksa": "Diperiksa",
+		"dikerjakan": "Dikerjakan",
+		"selesai": "Selesai",
+		"diambil": "Sudah diambil",
+		"didiagnosa": "Didiagnosa",
+		"tunggu_part": "Tunggu part",
+		"dijadwalkan": "Dijadwalkan",
+		"berangkat": "Berangkat",
+		"batal": "Batal",
+		"lunas": "Lunas",
+		"garansi": "Garansi aktif",
+		"belum_diambil": "Belum diambil",
+		"klaim": "Klaim garansi",
+		"approved": "Disetujui",
+		"waiting": "Menunggu persetujuan",
+		"rejected": "Ditolak"
+	},
+	"cat": {
+		"resistor": "Resistor",
+		"kapasitor": "Kapasitor",
+		"ic": "IC",
+		"fuse": "Fuse",
+		"mosfet": "Mosfet",
+		"flyback": "Flyback",
+		"trafo": "Trafo",
+		"dioda": "Dioda",
+		"pemanas": "Pemanas",
+		"kabel": "Kabel",
+		"led": "LED backlight",
+		"lainnya": "Lainnya"
+	},
+	"zone": {
+		"z1": "Zona 1",
+		"z2": "Zona 2",
+		"z3": "Zona 3"
+	},
+	"footer": {
+		"tagline": "Servis elektronik rumah tangga di Ngagel, Surabaya, sejak 2011.",
+		"address": "Alamat",
+		"social": "Instagram @hasan.elektronik",
+		"hours": "Jam buka",
+		"staff": "Staf",
+		"staffLink": "Masuk ke panel admin",
+		"copy": "© 2026 Hasan Elektronik. Semua data di halaman ini fiktif.",
+		"credit": "Template oleh SumberDev"
+	},
+	"landing": {
+		"meta": {
+			"title": "Hasan Elektronik: servis TV, rice cooker, dan elektronik rumah tangga di Surabaya"
+		},
+		"nav": {
+			"services": "Layanan",
+			"info": "Info bengkel",
+			"gallery": "Meja kerja",
+			"reviews": "Ulasan",
+			"visit": "Lokasi",
+			"faq": "Tanya jawab",
+			"book": "Booking",
+			"staff": "Masuk staf ke panel admin",
+			"staffShort": "Masuk"
+		},
+		"hero": {
+			"eyebrow": "Ngagel, Surabaya. Buka sejak 2011.",
+			"title": "Servis elektronik rumah tangga di Ngagel, Surabaya.",
+			"lead": "TV, rice cooker, setrika, speaker, dan kipas angin. Dicek gratis, biaya disetujui dulu sebelum dibongkar, dan dites lagi sebelum diantar pulang.",
+			"book": "Booking servis",
+			"prices": "Lihat harga",
+			"hours": "Buka Senin sampai Sabtu, 08.30 sampai 17.00. Minggu tutup.",
+			"visual": "Rice cooker di atas podium bundar, berputar pelan",
+			"benchTitle": "Meja kerja hari ini",
+			"benches": [
+				{
+					"code": "M1",
+					"label": "TV 43 inci",
+					"busy": true
+				},
+				{
+					"code": "M2",
+					"label": "Rice cooker",
+					"busy": true
+				},
+				{
+					"code": "M3",
+					"label": "Speaker",
+					"busy": true
+				},
+				{
+					"code": "M4",
+					"label": "Kipas",
+					"busy": true
+				},
+				{
+					"code": "M5",
+					"label": "Kosong",
+					"busy": false
+				},
+				{
+					"code": "M6",
+					"label": "Kosong",
+					"busy": false
+				}
+			],
+			"benchNote": "4 dari 6 meja terisi. Masih ada 2 slot servis kilat.",
+			"busyTitle": "Jam ramai hari ini",
+			"busyAlt": "Grafik batang jumlah pelanggan per jam dari pukul 8 sampai 17, puncak sekitar pukul 10",
+			"busyNote": "Paling lega pukul 13.00 sampai 14.00."
+		},
+		"menu": {
+			"label": "Layanan dan harga",
+			"title": "Pilih yang rusak, lihat harganya sebelum datang.",
+			"lead": "Harga di bawah adalah ongkos jasa, mulai dari. Komponen dihitung terpisah dan baru dipasang setelah Anda setuju.",
+			"tabs": "Kategori layanan",
+			"add": "Tambah ke rencana kunjungan",
+			"remove": "Hapus dari rencana kunjungan",
+			"foot": "Diagnosa dan ukur awal gratis. Garansi 1 bulan untuk setiap pekerjaan, tercatat di nota.",
+			"cats": [
+				{
+					"id": "tv",
+					"name": "TV dan layar",
+					"blurb": "TV LED dan LCD 24 sampai 65 inci. Harga disetujui sebelum dibongkar.",
+					"photoAlt": "Jalur tembaga pada papan sirkuit yang sedang diperiksa",
+					"items": [
+						{
+							"id": "tv-mati",
+							"name": "TV mati total, lampu standby nyala",
+							"time": "2 sampai 4 hari",
+							"note": "Biasanya IC regulator atau elco menggembung."
+						},
+						{
+							"id": "tv-backlight",
+							"name": "TV menyala lalu gelap (LED backlight)",
+							"time": "3 sampai 5 hari",
+							"note": "Ganti strip LED untuk 32 sampai 43 inci."
+						},
+						{
+							"id": "tv-garis",
+							"name": "Layar bergaris atau berkedip",
+							"time": "3 sampai 6 hari",
+							"note": "Kabel flexi dicek dulu, panel diganti hanya bila benar perlu."
+						},
+						{
+							"id": "tv-suara",
+							"name": "Ada gambar, tidak ada suara",
+							"time": "1 sampai 2 hari",
+							"note": "Biasanya IC audio atau solderan speaker."
+						}
+					]
+				},
+				{
+					"id": "dapur",
+					"name": "Rice cooker dan setrika",
+					"blurb": "Dua barang yang paling sering datang. Thermostat dan elemen selalu ada di laci.",
+					"photoAlt": "Tangan teknisi memegang pinset di atas papan sirkuit",
+					"items": [
+						{
+							"id": "rc-panas",
+							"name": "Rice cooker tidak panas",
+							"time": "1 sampai 2 hari",
+							"note": "Ganti thermostat atau termal fuse."
+						},
+						{
+							"id": "rc-elemen",
+							"name": "Ganti elemen pemanas rice cooker",
+							"time": "1 sampai 2 hari",
+							"note": "Sudah termasuk elemen 400 watt."
+						},
+						{
+							"id": "st-elemen",
+							"name": "Setrika tidak panas",
+							"time": "1 hari",
+							"note": "Ganti elemen atau kabel, bisa ditunggu."
+						},
+						{
+							"id": "st-uap",
+							"name": "Setrika uap tidak keluar uap",
+							"time": "1 sampai 2 hari",
+							"note": "Kerak dibongkar, pompa kecil diganti bila perlu."
+						}
+					]
+				},
+				{
+					"id": "audio",
+					"name": "Speaker dan audio",
+					"blurb": "Speaker aktif, karaoke, dan bluetooth portabel.",
+					"photoAlt": "Papan sirkuit hijau dengan jalur dan titik solder",
+					"items": [
+						{
+							"id": "sp-pecah",
+							"name": "Suara pecah atau dengung",
+							"time": "2 sampai 3 hari",
+							"note": "Biasanya kapasitor filter atau kabel ground."
+						},
+						{
+							"id": "sp-mati",
+							"name": "Satu sisi mati atau tidak menyala",
+							"time": "2 sampai 3 hari",
+							"note": "IC amplifier dan fuse diperiksa."
+						},
+						{
+							"id": "sp-bt",
+							"name": "Bluetooth putus-putus",
+							"time": "1 sampai 2 hari",
+							"note": "Modul dan antena disolder ulang."
+						},
+						{
+							"id": "sp-jack",
+							"name": "Servis volume dan colokan",
+							"time": "1 hari",
+							"note": "Potensiometer dibersihkan, jack longgar diganti."
+						}
+					]
+				},
+				{
+					"id": "kipas",
+					"name": "Kipas angin",
+					"blurb": "Berdiri, dinding, atau meja. Dinamo dibelit ulang di sini.",
+					"photoAlt": "Perangkat elektronik dibongkar rapi di atas meja putih",
+					"items": [
+						{
+							"id": "kp-kapasitor",
+							"name": "Putaran lemah dan berdecit",
+							"time": "1 hari",
+							"note": "Ganti kapasitor, bearing diberi gemuk baru."
+						},
+						{
+							"id": "kp-belit",
+							"name": "Belit ulang dinamo",
+							"time": "2 sampai 3 hari",
+							"note": "Kawat email baru, dites 1 jam sebelum diambil."
+						},
+						{
+							"id": "kp-saklar",
+							"name": "Ganti saklar kecepatan atau timer",
+							"time": "1 hari",
+							"note": "Dites tiga kecepatan setelah dipasang."
+						}
+					]
+				},
+				{
+					"id": "rumah",
+					"name": "Panggilan ke rumah",
+					"blurb": "Untuk TV besar atau barang yang susah dibawa. Teknisi datang membawa laci komponen.",
+					"photoAlt": "Tangan teknisi bekerja di atas papan sirkuit",
+					"items": [
+						{
+							"id": "ph-z1",
+							"name": "Zona 1: Ngagel, Darmo, Gubeng, Wonokromo",
+							"time": "Hari yang sama bila sebelum 14.00",
+							"note": "Ongkos transport. Cek di rumah gratis bila jadi diservis."
+						},
+						{
+							"id": "ph-z2",
+							"name": "Zona 2: Rungkut, Mulyosari, Kertajaya, Jemursari",
+							"time": "Besok atau lusa",
+							"note": "Ongkos transport zona 2."
+						},
+						{
+							"id": "ph-z3",
+							"name": "Zona 3: Gunung Anyar, Tambaksari, Dukuh Kupang",
+							"time": "Jadwal diatur lewat telepon",
+							"note": "Ongkos transport zona 3."
+						}
+					]
+				}
+			]
+		},
+		"plan": {
+			"title": "Rencana kunjungan",
+			"count": "{n} layanan dipilih",
+			"from": "Mulai dari",
+			"book": "Booking",
+			"clear": "Kosongkan pilihan"
+		},
+		"info": {
+			"label": "Info bengkel",
+			"title": "Sebelum datang, lihat dulu berapa lama dan kapan paling lega.",
+			"duration": {
+				"title": "Berapa lama servisnya",
+				"lead": "Rata-rata waktu kerja sepanjang 2025, dihitung dari barang diterima sampai siap diambil.",
+				"rows": [
+					"Rice cooker dan setrika",
+					"Kipas angin",
+					"TV mati total",
+					"TV backlight",
+					"TV layar bergaris",
+					"Speaker dan audio"
+				],
+				"range": "{min} sampai {max} hari",
+				"legend": "Garis vermilion: rata-rata"
+			},
+			"crowd": {
+				"title": "Jam ramai",
+				"lead": "Makin pekat kotaknya, makin ramai. Datang di kotak yang pucat kalau mau dilayani tanpa antre.",
+				"tips": [
+					"Selasa dan Rabu siang paling lega.",
+					"Sabtu pagi penuh, TV besar sebaiknya booking dulu.",
+					"Jumat sore ramai karena banyak yang mengambil barang."
+				],
+				"days": [
+					"Sen",
+					"Sel",
+					"Rab",
+					"Kam",
+					"Jum",
+					"Sab"
+				],
+				"level0": "Tutup",
+				"level1": "Sepi",
+				"level2": "Agak ramai",
+				"level3": "Ramai",
+				"level4": "Padat",
+				"quiet": "Sepi",
+				"busy": "Ramai",
+				"alt": "Peta panas keramaian Senin sampai Sabtu, pukul 8 sampai 17"
+			},
+			"area": {
+				"title": "Wilayah panggilan",
+				"alt": "Peta wilayah panggilan dalam tiga zona di sekitar bengkel",
+				"shop": "Bengkel",
+				"zones": [
+					{
+						"name": "Zona 1, sampai 3 km",
+						"spots": [
+							"Ngagel",
+							"Darmo",
+							"Gubeng",
+							"Wonokromo"
+						]
+					},
+					{
+						"name": "Zona 2, 3 sampai 7 km",
+						"spots": [
+							"Rungkut",
+							"Mulyosari",
+							"Kertajaya",
+							"Jemursari"
+						]
+					},
+					{
+						"name": "Zona 3, 7 sampai 12 km",
+						"spots": [
+							"Gunung Anyar",
+							"Tambaksari",
+							"Dukuh Kupang"
+						]
+					}
+				],
+				"note": "Tarif adalah ongkos transport pulang pergi. Cek di rumah gratis bila jadi diservis di tempat."
+			}
+		},
+		"gallery": {
+			"label": "Meja kerja",
+			"title": "Isi meja kerja kami minggu ini",
+			"lead": "Gerakkan kursor atau geser jari. Ini papan sirkuit yang sedang kami ukur dan solder.",
+			"captions": [
+				{
+					"code": "M1",
+					"text": "Papan komputer lama, tegangan diukur sebelum solder dipanaskan.",
+					"alt": "Tangan teknisi memegang pinset di atas motherboard komputer"
+				},
+				{
+					"code": "M2",
+					"text": "Dibongkar rapi, tiap sekrup diletakkan berurutan supaya pulang dalam keadaan utuh.",
+					"alt": "Perangkat elektronik dibongkar di atas meja putih dengan obeng merah"
+				},
+				{
+					"code": "M3",
+					"text": "Jalur tembaga papan TV, dicek satu per satu.",
+					"alt": "Jalur tembaga hijau pada papan sirkuit dilihat miring"
+				},
+				{
+					"code": "M4",
+					"text": "Sisi solderan, tempat retak halus paling sering bersembunyi.",
+					"alt": "Sisi solderan papan sirkuit hijau dengan titik-titik logam"
+				}
+			]
+		},
+		"reviews": {
+			"label": "Ulasan",
+			"title": "Kata pelanggan yang barangnya sudah pulang",
+			"prev": "Ulasan sebelumnya",
+			"next": "Ulasan berikutnya",
+			"photoAlt": "Papan sirkuit hijau dilihat dari dekat",
+			"item": "Barang",
+			"issue": "Kerusakan",
+			"cost": "Biaya",
+			"time": "Lama",
+			"stamp": "Lulus uji",
+			"items": [
+				{
+					"name": "Retno Widyastuti",
+					"area": "Darmo",
+					"item": "Rice cooker 1,8 liter",
+					"issue": "Tidak panas, thermostat lengket",
+					"time": "1 hari",
+					"quote": "Sudah mau beli baru. Pak Hasan buka di depan saya, tunjukkan thermostat yang lengket, ganti, besok paginya jadi. Nasi pertama langsung matang."
+				},
+				{
+					"name": "Bagus Prakoso",
+					"area": "Gubeng",
+					"item": "TV LED 43 inci",
+					"issue": "Mati total, dua elco menggembung",
+					"time": "3 hari",
+					"quote": "Fotonya dikirim lewat WhatsApp sebelum dikerjakan, saya tinggal jawab setuju. TV nyala lagi dan garansi sebulannya tertulis di nota."
+				},
+				{
+					"name": "Sulastri",
+					"area": "Wonokromo",
+					"item": "Kipas angin berdiri 16 inci",
+					"issue": "Berdecit, putaran lemah",
+					"time": "1 hari",
+					"quote": "Dua tahun berdecit, ternyata cuma kapasitor dan bearing kering. Empat puluh lima ribu, tidak ada tambahan yang diada-adakan."
+				},
+				{
+					"name": "Yohanes Tanuwijaya",
+					"area": "Rungkut",
+					"item": "Speaker karaoke 12 inci",
+					"issue": "Dengung keras",
+					"time": "2 hari",
+					"quote": "Dengungnya hilang, suaranya malah lebih bersih. Kapasitor filter lama yang sudah kembung ditunjukkan ke saya."
+				},
+				{
+					"name": "Dina Anggraini",
+					"area": "Mulyosari",
+					"item": "Setrika uap 400 watt",
+					"issue": "Percikan saat dicolok",
+					"time": "1 hari",
+					"quote": "Kabelnya terkelupas di pangkal. Diganti dan dites di depan saya sebelum dibungkus. Sore itu masih sempat dipakai menyetrika."
+				}
+			]
+		},
+		"visit": {
+			"label": "Lokasi dan jam buka",
+			"title": "Mampir, atau booking dulu supaya tidak antre.",
+			"mapAlt": "Peta sederhana: bengkel di sisi selatan jalan utama Ngagel",
+			"street": "Jl. Ngagel Jaya Selatan",
+			"landmark": "Dekat pertigaan Ngagel",
+			"address": "Jl. Ngagel Jaya Selatan No. 41, Ngagel, Wonokromo, Surabaya 60246",
+			"phone": "Telepon dan WhatsApp 0812-5550-1241",
+			"hoursCaption": "Jam buka bengkel",
+			"hours": [
+				{
+					"day": "Senin sampai Jumat",
+					"time": "08.30 sampai 17.00"
+				},
+				{
+					"day": "Sabtu",
+					"time": "08.30 sampai 15.00"
+				},
+				{
+					"day": "Minggu",
+					"time": "Tutup, panggilan lewat telepon"
+				}
+			],
+			"book": "Booking jadwal",
+			"wa": "Chat WhatsApp",
+			"waDemo": "Ini demo. Di situs sungguhan, tombol ini membuka WhatsApp bengkel."
+		},
+		"faq": {
+			"label": "Tanya jawab",
+			"title": "Yang sering ditanyakan sebelum datang",
+			"items": [
+				{
+					"q": "Apakah cek kerusakan dikenakan biaya?",
+					"a": "Tidak. Cek dan ukur awal gratis. Kami baru membongkar setelah Anda setuju dengan perkiraan biayanya. Kalau tidak jadi, barang pulang utuh tanpa biaya."
+				},
+				{
+					"q": "Bagaimana kalau biayanya lebih mahal dari perkiraan?",
+					"a": "Kami hubungi Anda lagi sebelum menambah komponen. Tanpa persetujuan Anda, tidak ada komponen yang dipasang."
+				},
+				{
+					"q": "Garansinya berlaku untuk apa?",
+					"a": "Satu bulan untuk pekerjaan dan komponen yang kami pasang, tercatat di nota. Kerusakan lain di barang yang sama tidak termasuk."
+				},
+				{
+					"q": "Kalau barang saya ternyata tidak bisa diperbaiki?",
+					"a": "Tidak ada biaya bila belum dibongkar. Kalau sudah dibongkar atas persetujuan Anda lalu tidak layak diperbaiki, hanya dikenakan ongkos bongkar Rp 25.000."
+				},
+				{
+					"q": "Berapa lama barang boleh dititip setelah selesai?",
+					"a": "Kami simpan 30 hari tanpa biaya. Lewat dari itu, kami telepon dulu sebelum memutuskan apa pun."
+				},
+				{
+					"q": "Bisa servis TV besar di rumah?",
+					"a": "Bisa. TV 43 inci ke atas paling enak dicek di rumah. Pilih zona Anda di bagian wilayah panggilan, ongkos transport mulai Rp 15.000."
+				}
+			]
+		},
+		"book": {
+			"title": "Booking servis",
+			"submit": "Kirim booking",
+			"name": "Nama Anda",
+			"phone": "Nomor HP atau WhatsApp",
+			"device": "Barang yang diservis",
+			"mode": "Cara servis",
+			"slot": "Kapan Anda datang",
+			"note": "Keluhan",
+			"notePh": "Contoh: TV tiba-tiba mati, lampu merah menyala",
+			"devices": [
+				{
+					"value": "tv",
+					"label": "TV"
+				},
+				{
+					"value": "ricecooker",
+					"label": "Rice cooker"
+				},
+				{
+					"value": "setrika",
+					"label": "Setrika"
+				},
+				{
+					"value": "speaker",
+					"label": "Speaker"
+				},
+				{
+					"value": "kipas",
+					"label": "Kipas angin"
+				}
+			],
+			"modes": [
+				{
+					"value": "bengkel",
+					"label": "Saya datang ke bengkel"
+				},
+				{
+					"value": "rumah",
+					"label": "Teknisi datang ke rumah"
+				}
+			],
+			"slots": [
+				"Besok pagi, 08.30 sampai 12.00",
+				"Besok siang, 13.00 sampai 17.00",
+				"Lusa pagi, 08.30 sampai 12.00",
+				"Lusa siang, 13.00 sampai 17.00"
+			],
+			"toast": "Booking terkirim. Kami hubungi lewat WhatsApp untuk konfirmasi.",
+			"doneTitle": "Booking tercatat",
+			"doneText": "Terima kasih, {name}. Kami hubungi Anda sebelum jadwal untuk konfirmasi.",
+			"ticket": "Nomor antrean",
+			"demoNote": "Ini demo: data tidak dikirim ke mana pun."
+		}
+	},
+	"auth": {
+		"backToSite": "Kembali ke website",
+		"demoNote": "Demo: isian sudah terisi, tidak ada data yang dikirim.",
+		"login": {
+			"tag": "Pintu staf",
+			"title": "Solder sudah panas? Masuk dulu.",
+			"subtitle": "Panel admin untuk pemilik dan teknisi Hasan Elektronik.",
+			"remember": "Ingat saya di perangkat ini",
+			"forgot": "Lupa kata sandi?",
+			"submit": "Masuk ke meja admin",
+			"success": "Selamat datang kembali.",
+			"noAccount": "Teknisi baru?",
+			"register": "Daftarkan akun"
+		},
+		"register": {
+			"tag": "Akun baru",
+			"title": "Tambah satu teknisi ke meja kerja.",
+			"subtitle": "Isi data singkat. Di demo ini akun langsung aktif.",
+			"passwordHint": "Minimal 8 karakter.",
+			"agree": "Saya setuju catatan servis dipakai untuk keperluan bengkel",
+			"submit": "Daftar",
+			"success": "Akun dibuat. Selamat bekerja.",
+			"haveAccount": "Sudah punya akun?",
+			"login": "Masuk"
+		},
+		"forgot": {
+			"tag": "Kata sandi",
+			"title": "Lupa kata sandi? Kami kirim tautannya.",
+			"subtitle": "Masukkan email akun Anda.",
+			"submit": "Kirim tautan",
+			"sentTitle": "Tautan terkirim",
+			"sentText": "Cek kotak masuk {email}. Tautan berlaku 1 jam (demo: tidak ada email yang dikirim).",
+			"back": "Kembali ke halaman masuk"
+		}
+	},
+	"manage": {
+		"summary": "Ringkasan",
+		"editTitle": "Ubah data",
+		"deleteTitle": "Hapus data?",
+		"deleteText": "{name} akan dihapus dari daftar ini.",
+		"filterStatus": "Filter status",
+		"all": "Semua"
+	},
+	"dashboard": {
+		"title": "Papan antrean",
+		"strip": "Ringkasan hari ini",
+		"board": "Papan alur kerja",
+		"columns": [
+			"Masuk",
+			"Dikerjakan",
+			"Menunggu",
+			"Selesai"
+		],
+		"days": [
+			"Sen",
+			"Sel",
+			"Rab",
+			"Kam",
+			"Jum",
+			"Sab",
+			"Min"
+		],
+		"cats": [
+			"TV",
+			"Rice cooker",
+			"Barang kecil",
+			"Panggilan"
+		],
+		"moved": "Kartu dipindahkan.",
+		"kpi": {
+			"intake": "Masuk per jam",
+			"intakeAlt": "Grafik batang jumlah barang masuk per jam, pukul 8 sampai 17",
+			"wait": "Waktu tunggu",
+			"days": "{n} hari",
+			"waitAlt": "Grafik garis waktu tunggu 14 hari terakhir",
+			"done": "Selesai vs target",
+			"target": "Target 12 per hari",
+			"doneAlt": "Cincin progres: 9 dari 12 selesai",
+			"value": "Nilai transaksi",
+			"valueAlt": "Grafik area nilai transaksi 14 hari terakhir"
+		},
+		"age": "{n} hari",
+		"more": "+{n} kartu lainnya",
+		"weekly": "Pendapatan mingguan",
+		"weeklyAlt": "Batang bertumpuk pendapatan per hari menurut jenis servis",
+		"mix": "Jenis barang",
+		"mixUnit": "barang",
+		"mixAlt": "Donat komposisi jenis barang",
+		"heat": "Jam sibuk",
+		"heatAlt": "Peta panas jumlah barang masuk per hari dan jam",
+		"heatCell": "{n} barang",
+		"techs": "Servis selesai per teknisi",
+		"back": "Mundur",
+		"next": "Maju",
+		"d": {
+			"id": "No. servis",
+			"customer": "Pelanggan",
+			"diagnosis": "Diagnosa",
+			"estimate": "Estimasi",
+			"approval": "Persetujuan",
+			"tech": "Teknisi",
+			"stage": "Tahap"
+		}
+	},
+	"intake": {
+		"add": "Barang masuk baru",
+		"col": {
+			"id": "No. tiket",
+			"customer": "Pelanggan",
+			"device": "Barang",
+			"complaint": "Keluhan",
+			"accessories": "Kelengkapan",
+			"photos": "Foto",
+			"date": "Masuk",
+			"status": "Status"
+		},
+		"f": {
+			"brand": "Merek",
+			"spec": "Ukuran atau tipe"
+		},
+		"sum": {
+			"week": "Masuk 7 hari",
+			"weekAlt": "Batang jumlah barang masuk 7 hari terakhir",
+			"types": "Jenis barang",
+			"complete": "Kelengkapan tercatat",
+			"completeAlt": "Cincin persentase barang dengan kelengkapan tercatat",
+			"completeText": "{n} dari {total} barang datang dengan kelengkapan."
+		}
+	},
+	"repairs": {
+		"add": "Catat diagnosa",
+		"col": {
+			"id": "No. servis",
+			"device": "Barang",
+			"diagnosis": "Diagnosa komponen",
+			"estimate": "Estimasi",
+			"approval": "Persetujuan",
+			"status": "Status",
+			"tech": "Teknisi"
+		},
+		"sum": {
+			"stage": "Tahap pengerjaan",
+			"money": "Estimasi biaya",
+			"load": "Beban teknisi"
+		}
+	},
+	"parts": {
+		"add": "Tambah komponen",
+		"col": {
+			"id": "Kode",
+			"name": "Komponen",
+			"category": "Kategori",
+			"stock": "Stok / minimum",
+			"price": "Harga beli",
+			"drawer": "Laci"
+		},
+		"low": "Menipis",
+		"f": {
+			"min": "Stok minimum"
+		},
+		"sum": {
+			"low": "Stok menipis",
+			"none": "Semua stok aman.",
+			"value": "Nilai stok per kategori",
+			"health": "Stok sehat",
+			"healthAlt": "Cincin persentase komponen di atas stok minimum",
+			"healthText": "{n} komponen di bawah minimum"
+		}
+	},
+	"callouts": {
+		"add": "Jadwalkan panggilan",
+		"col": {
+			"id": "No.",
+			"customer": "Pelanggan",
+			"item": "Barang",
+			"at": "Jadwal",
+			"fee": "Transport",
+			"tech": "Teknisi",
+			"status": "Status"
+		},
+		"f": {
+			"address": "Alamat",
+			"zone": "Zona"
+		},
+		"sum": {
+			"week": "Jadwal teknisi 7 hari",
+			"weekAlt": "Tabel jumlah panggilan per teknisi untuk 7 hari ke depan",
+			"zones": "Transport per zona",
+			"done": "Panggilan selesai",
+			"doneAlt": "Cincin persentase panggilan selesai",
+			"doneText": "{n} panggilan selesai."
+		}
+	},
+	"notes": {
+		"add": "Buat nota",
+		"col": {
+			"id": "No. nota",
+			"customer": "Pelanggan",
+			"item": "Barang",
+			"labor": "Jasa",
+			"parts": "Komponen",
+			"total": "Total",
+			"warranty": "Garansi sampai",
+			"status": "Status"
+		},
+		"sum": {
+			"warranty": "Garansi aktif",
+			"warrantyAlt": "Cincin persentase nota yang masih bergaransi",
+			"warrantyText": "{n} nota masih dalam garansi.",
+			"mix": "Jasa dan komponen",
+			"stale": "Belum diambil",
+			"staleText": "Senilai {total} menunggu di rak."
+		}
+	}
+}

@@ -1,0 +1,292 @@
+/*
+ * Token desain. SATU-SATUNYA tempat mengganti warna & font template.
+ * QA membaca --color-primary* dan --color-accent*: hue OKLCH/HSL 190 sampai 300 (biru/ungu) DITOLAK.
+ */
+@import 'tailwindcss';
+
+@font-face {
+	font-family: 'Newsreader Variable';
+	font-style: normal;
+	font-display: swap;
+	font-weight: 200 800;
+	src: url('@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2') format('woff2-variations');
+	unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215;
+}
+@font-face {
+	font-family: 'Newsreader Variable';
+	font-style: normal;
+	font-display: swap;
+	font-weight: 200 800;
+	src: url('@fontsource-variable/newsreader/files/newsreader-latin-ext-wght-normal.woff2') format('woff2-variations');
+	unicode-range: U+100-130, U+134-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1E80-1E85, U+1EF2-1EF9, U+20A1-20BD;
+}
+@font-face {
+	font-family: 'Hanken Grotesk Variable';
+	font-style: normal;
+	font-display: swap;
+	font-weight: 100 900;
+	src: url('@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2') format('woff2-variations');
+	unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215;
+}
+@font-face {
+	font-family: 'Hanken Grotesk Variable';
+	font-style: normal;
+	font-display: swap;
+	font-weight: 100 900;
+	src: url('@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-ext-wght-normal.woff2') format('woff2-variations');
+	unicode-range: U+100-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1E80-1E85, U+1EF2-1EF9, U+20A1-20BD;
+}
+
+/* Cadangan dengan metrik mirip, supaya tidak ada pergeseran tata letak saat font asli selesai dimuat. */
+@font-face {
+	font-family: 'Newsreader Fallback';
+	src: local('Times New Roman'), local('Liberation Serif'), local('Tinos');
+	size-adjust: 98%;
+	ascent-override: 92%;
+	descent-override: 26%;
+	line-gap-override: 0%;
+}
+@font-face {
+	font-family: 'Hanken Fallback';
+	src: local('Arial'), local('Liberation Sans'), local('Arimo');
+	size-adjust: 100%;
+	ascent-override: 96%;
+	descent-override: 24%;
+	line-gap-override: 0%;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+/* Aktif saat sidebar desktop diciutkan (atribut dipasang di <html> oleh theme-init.js & store ui). Pakai bersama lg: */
+@custom-variant sidebar-collapsed (&:where([data-sidebar='collapsed'] *));
+
+@theme {
+	--font-sans: 'Hanken Grotesk Variable', 'Hanken Fallback', ui-sans-serif, system-ui, sans-serif;
+	--font-display: 'Newsreader Variable', 'Newsreader Fallback', ui-serif, Georgia, serif;
+	--font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+	/* Primer: giok */
+	--color-primary-50: oklch(0.975 0.015 165);
+	--color-primary-100: oklch(0.94 0.035 165);
+	--color-primary-200: oklch(0.88 0.065 165);
+	--color-primary-300: oklch(0.8 0.09 165);
+	--color-primary-400: oklch(0.7 0.105 165);
+	--color-primary-500: oklch(0.62 0.11 165);
+	--color-primary-600: oklch(0.55 0.11 165);
+	--color-primary-700: oklch(0.47 0.095 165);
+	--color-primary-800: oklch(0.39 0.078 166);
+	--color-primary-900: oklch(0.32 0.062 167);
+	--color-primary-950: oklch(0.22 0.045 168);
+
+	/* Aksen: vermilion (cap/stempel) */
+	--color-accent-50: oklch(0.97 0.02 35);
+	--color-accent-100: oklch(0.94 0.045 33);
+	--color-accent-200: oklch(0.88 0.09 31);
+	--color-accent-300: oklch(0.8 0.14 30);
+	--color-accent-400: oklch(0.71 0.17 29);
+	--color-accent-500: oklch(0.62 0.19 28);
+	--color-accent-600: oklch(0.55 0.19 28);
+	--color-accent-700: oklch(0.47 0.16 28);
+	--color-accent-800: oklch(0.39 0.13 28);
+	--color-accent-900: oklch(0.32 0.1 28);
+	--color-accent-950: oklch(0.22 0.07 28);
+
+	--radius-card: 2px;
+	--shadow-card: 0 0 0 0 transparent;
+	--ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Warna semantik: berubah otomatis di mode gelap. */
+:root {
+	--page: oklch(1 0 0);
+	--surface: oklch(1 0 0);
+	--surface-2: oklch(0.966 0.003 165);
+	--stage: oklch(0.955 0.004 165);
+	--line: oklch(0.86 0.004 165);
+	--fg: oklch(0.2 0.01 165);
+	--muted: oklch(0.44 0.012 165);
+	--primary: var(--color-primary-700);
+	--primary-fg: oklch(1 0 0);
+	--primary-soft: var(--color-primary-50);
+	--primary-soft-fg: var(--color-primary-800);
+	--accent: var(--color-accent-500);
+	--accent-fg: oklch(0.16 0.03 28);
+	--stamp: var(--color-accent-700);
+	--ring: var(--color-primary-600);
+	--photo-filter: none;
+}
+
+.dark {
+	--page: oklch(0.15 0.004 165);
+	--surface: oklch(0.2 0.005 165);
+	--surface-2: oklch(0.245 0.006 165);
+	--stage: oklch(0.12 0.004 165);
+	--line: oklch(0.34 0.008 165);
+	--fg: oklch(0.96 0.004 165);
+	--muted: oklch(0.72 0.01 165);
+	--primary: var(--color-primary-400);
+	--primary-fg: oklch(0.16 0.04 165);
+	--primary-soft: oklch(0.3 0.05 165);
+	--primary-soft-fg: var(--color-primary-200);
+	--accent: var(--color-accent-400);
+	--accent-fg: oklch(0.16 0.03 28);
+	--stamp: var(--color-accent-300);
+	--ring: var(--color-primary-400);
+	--photo-filter: brightness(0.74) saturate(0.9);
+}
+
+@theme inline {
+	--color-page: var(--page);
+	--color-surface: var(--surface);
+	--color-surface-2: var(--surface-2);
+	--color-stage: var(--stage);
+	--color-line: var(--line);
+	--color-fg: var(--fg);
+	--color-muted: var(--muted);
+	--color-primary: var(--primary);
+	--color-primary-fg: var(--primary-fg);
+	--color-primary-soft: var(--primary-soft);
+	--color-primary-soft-fg: var(--primary-soft-fg);
+	--color-accent: var(--accent);
+	--color-accent-fg: var(--accent-fg);
+	--color-stamp: var(--stamp);
+	--color-ring: var(--ring);
+}
+
+@layer base {
+	html {
+		-webkit-text-size-adjust: 100%;
+		text-rendering: optimizeLegibility;
+	}
+	body {
+		@apply bg-page font-sans text-fg antialiased;
+	}
+	h1,
+	h2,
+	h3 {
+		font-family: var(--font-display);
+		font-weight: 500;
+		letter-spacing: -0.01em;
+	}
+	.photo {
+		filter: var(--photo-filter);
+		transition: filter 0.3s;
+	}
+	.num {
+		font-variant-numeric: tabular-nums;
+	}
+	/* Gerak elastis: pantulan kecil saat hover/aktif. */
+	.spring {
+		transition:
+			transform 0.35s var(--ease-spring),
+			background-color 0.2s,
+			color 0.2s,
+			box-shadow 0.2s,
+			border-color 0.2s,
+			filter 0.2s;
+	}
+	.spring:hover {
+		transform: translateY(-2px);
+	}
+	.spring:active {
+		transform: translateY(0) scale(0.97);
+	}
+	/* Cap vermilion */
+	.stamp {
+		display: inline-block;
+		border: 2px solid var(--stamp);
+		color: var(--stamp);
+		padding: 0.15rem 0.5rem;
+		font-weight: 800;
+		font-size: 0.72rem;
+		letter-spacing: 0.14em;
+		text-transform: uppercase;
+		transform: rotate(-4deg);
+		outline: 1px solid var(--stamp);
+		outline-offset: 2px;
+		opacity: 0.92;
+	}
+	/* Jalur tembaga: garis ganda tipis */
+	.trace {
+		background-image: linear-gradient(var(--line), var(--line)), linear-gradient(var(--line), var(--line));
+		background-size: 100% 1px, 100% 1px;
+		background-position: 0 0, 0 4px;
+		background-repeat: no-repeat;
+	}
+	.grid-paper {
+		background-image: linear-gradient(to right, color-mix(in oklab, var(--line) 55%, transparent) 1px, transparent 1px), linear-gradient(to bottom, color-mix(in oklab, var(--line) 55%, transparent) 1px, transparent 1px);
+		background-size: 32px 32px;
+	}
+	.leader {
+		flex: 1;
+		min-width: 1rem;
+		border-bottom: 2px dotted var(--line);
+		transform: translateY(-4px);
+	}
+
+	:focus-visible {
+		outline: 2px solid var(--ring);
+		outline-offset: 2px;
+	}
+	::selection {
+		background: var(--color-primary-200);
+		color: var(--color-primary-950);
+	}
+	[hidden] {
+		display: none !important;
+	}
+}
+
+/* Disembunyikan sebentar saat bahasa tersimpan bukan bahasa bawaan (diatur static/theme-init.js). Ada pengaman: tetap tampil setelah 1,2 dtk. */
+html[data-i18n-pending] body {
+	visibility: hidden;
+	animation: sd-reveal 0s linear 1.2s forwards;
+}
+@keyframes sd-reveal {
+	to {
+		visibility: visible;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}
+
+/* Animasi masuk toast (pengganti transition:fly Svelte). */
+.sd-toast-in {
+	animation: sd-toast-in 200ms ease-out;
+}
+@keyframes sd-toast-in {
+	from {
+		opacity: 0;
+		transform: translateY(16px);
+	}
+}
+
+/* Palet grafik (tanpa biru/ungu): giok, vermilion, emas, abu-hijau */
+:root {
+	--viz-1: oklch(0.5 0.1 165);
+	--viz-2: oklch(0.62 0.19 28);
+	--viz-3: oklch(0.74 0.12 85);
+	--viz-4: oklch(0.62 0.025 165);
+	--viz-grid: oklch(0.9 0.004 165);
+}
+.dark {
+	--viz-1: oklch(0.72 0.11 165);
+	--viz-2: oklch(0.7 0.17 29);
+	--viz-3: oklch(0.8 0.12 85);
+	--viz-4: oklch(0.62 0.03 165);
+	--viz-grid: oklch(0.32 0.008 165);
+}
+
+@keyframes sd-rise {
+	from {
+		transform: translateY(10px);
+	}
+}

@@ -1,0 +1,862 @@
+{
+	"brand": {
+		"name": "Hasan Elektronik",
+		"short": "Hasan",
+		"rest": "Elektronik"
+	},
+	"meta": {
+		"description": "Hasan Elektronik: repair for TVs, rice cookers, irons, speakers, and fans in Ngagel, Surabaya. Free inspection, price agreed first, 1-month warranty."
+	},
+	"lang": {
+		"short": "EN",
+		"switch": "Switch language to Bahasa Indonesia",
+		"id": "Bahasa Indonesia",
+		"en": "English"
+	},
+	"theme": {
+		"toDark": "Switch to dark mode",
+		"toLight": "Switch to light mode",
+		"system": "Follow system",
+		"light": "Light",
+		"dark": "Dark"
+	},
+	"a11y": {
+		"skipToContent": "Skip to main content",
+		"toggleSidebar": "Open or close the side menu",
+		"closeMenu": "Close menu",
+		"sidebar": "Side menu",
+		"mainNav": "Main navigation",
+		"breadcrumb": "Breadcrumb",
+		"notifications": "Notifications"
+	},
+	"navbar": {
+		"profile": "My profile",
+		"logout": "Log out"
+	},
+	"action": {
+		"save": "Save",
+		"cancel": "Cancel",
+		"close": "Close",
+		"edit": "Edit",
+		"delete": "Delete"
+	},
+	"toast": {
+		"added": "New entry added.",
+		"updated": "Entry updated.",
+		"deleted": "Entry deleted."
+	},
+	"validation": {
+		"required": "Required.",
+		"email": "Enter a valid email address.",
+		"phone": "Enter a valid mobile number starting with 08.",
+		"minPassword": "At least {min} characters.",
+		"agree": "Please tick this first.",
+		"name": "Name needs at least 3 letters.",
+		"number": "Enter a number, 0 or more."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Password",
+		"showPassword": "Show password",
+		"hidePassword": "Hide password",
+		"name": "Name",
+		"phone": "Mobile number"
+	},
+	"table": {
+		"search": "Search...",
+		"empty": "No matching data.",
+		"showing": "Showing {from}-{to} of {total}",
+		"prev": "Previous page",
+		"next": "Next page",
+		"pagination": "Table pagination",
+		"actions": "Actions"
+	},
+	"error": {
+		"notFound": "Page not found",
+		"description": "The page you are looking for does not exist or has moved.",
+		"home": "Go to website"
+	},
+	"sidebar": {
+		"tag": "Admin panel",
+		"site": "View website"
+	},
+	"nav": {
+		"dashboard": "Queue board",
+		"intake": "Items received",
+		"repairs": "Repair status",
+		"parts": "Parts stock",
+		"callouts": "Home visits",
+		"notes": "Receipts and warranty"
+	},
+	"device": {
+		"tv": "TV",
+		"ricecooker": "Rice cooker",
+		"setrika": "Iron",
+		"speaker": "Speaker",
+		"kipas": "Fan"
+	},
+	"approval": {
+		"approved": "Approved",
+		"waiting": "Awaiting approval",
+		"rejected": "Declined"
+	},
+	"status": {
+		"diterima": "Received",
+		"diperiksa": "Inspected",
+		"dikerjakan": "In progress",
+		"selesai": "Done",
+		"diambil": "Collected",
+		"didiagnosa": "Diagnosed",
+		"tunggu_part": "Waiting for part",
+		"dijadwalkan": "Scheduled",
+		"berangkat": "On the way",
+		"batal": "Cancelled",
+		"lunas": "Paid",
+		"garansi": "Under warranty",
+		"belum_diambil": "Not collected",
+		"klaim": "Warranty claim",
+		"approved": "Approved",
+		"waiting": "Awaiting approval",
+		"rejected": "Declined"
+	},
+	"cat": {
+		"resistor": "Resistor",
+		"kapasitor": "Capacitor",
+		"ic": "IC",
+		"fuse": "Fuse",
+		"mosfet": "Mosfet",
+		"flyback": "Flyback",
+		"trafo": "Transformer",
+		"dioda": "Diode",
+		"pemanas": "Heater",
+		"kabel": "Cable",
+		"led": "LED backlight",
+		"lainnya": "Other"
+	},
+	"zone": {
+		"z1": "Zone 1",
+		"z2": "Zone 2",
+		"z3": "Zone 3"
+	},
+	"footer": {
+		"tagline": "Home electronics repair in Ngagel, Surabaya, since 2011.",
+		"address": "Address",
+		"social": "Instagram @hasan.elektronik",
+		"hours": "Opening hours",
+		"staff": "Staff",
+		"staffLink": "Sign in to the admin panel",
+		"copy": "© 2026 Hasan Elektronik. All data on this page is fictional.",
+		"credit": "Template by SumberDev"
+	},
+	"landing": {
+		"meta": {
+			"title": "Hasan Elektronik: TV, rice cooker, and home electronics repair in Surabaya"
+		},
+		"nav": {
+			"services": "Services",
+			"info": "Shop info",
+			"gallery": "Workbench",
+			"reviews": "Reviews",
+			"visit": "Visit",
+			"faq": "FAQ",
+			"book": "Book",
+			"staff": "Staff sign in to the admin panel",
+			"staffShort": "Sign in"
+		},
+		"hero": {
+			"eyebrow": "Ngagel, Surabaya. Open since 2011.",
+			"title": "Home electronics repair in Ngagel, Surabaya.",
+			"lead": "TVs, rice cookers, irons, speakers, and fans. Free inspection, the price agreed before we open anything up, and tested once more before it goes home.",
+			"book": "Book a repair",
+			"prices": "See prices",
+			"hours": "Open Monday to Saturday, 08.30 to 17.00. Closed on Sundays.",
+			"visual": "A rice cooker on a round podium, turning slowly",
+			"benchTitle": "Workbenches today",
+			"benches": [
+				{
+					"code": "M1",
+					"label": "43-inch TV",
+					"busy": true
+				},
+				{
+					"code": "M2",
+					"label": "Rice cooker",
+					"busy": true
+				},
+				{
+					"code": "M3",
+					"label": "Speaker",
+					"busy": true
+				},
+				{
+					"code": "M4",
+					"label": "Fan",
+					"busy": true
+				},
+				{
+					"code": "M5",
+					"label": "Free",
+					"busy": false
+				},
+				{
+					"code": "M6",
+					"label": "Free",
+					"busy": false
+				}
+			],
+			"benchNote": "4 of 6 benches in use. 2 express slots left.",
+			"busyTitle": "Busy hours today",
+			"busyAlt": "Bar chart of customers per hour from 8 to 17, peaking around 10",
+			"busyNote": "Quietest from 13.00 to 14.00."
+		},
+		"menu": {
+			"label": "Services and prices",
+			"title": "Pick what is broken, see the price before you come.",
+			"lead": "Prices below are the labour fee, starting from. Parts are charged separately and only fitted after you agree.",
+			"tabs": "Service categories",
+			"add": "Add to visit plan",
+			"remove": "Remove from visit plan",
+			"foot": "Inspection and first measurements are free. 1-month warranty on every job, written on the receipt.",
+			"cats": [
+				{
+					"id": "tv",
+					"name": "TVs and screens",
+					"blurb": "LED and LCD TVs from 24 to 65 inches. Price agreed before we open it up.",
+					"photoAlt": "Copper traces on a circuit board being inspected",
+					"items": [
+						{
+							"id": "tv-mati",
+							"name": "TV is dead, standby light is on",
+							"time": "2 to 4 days",
+							"note": "Usually the regulator IC or a swollen capacitor."
+						},
+						{
+							"id": "tv-backlight",
+							"name": "TV turns on then goes dark (LED backlight)",
+							"time": "3 to 5 days",
+							"note": "LED strip replacement for 32 to 43 inch sets."
+						},
+						{
+							"id": "tv-garis",
+							"name": "Lines or flicker on screen",
+							"time": "3 to 6 days",
+							"note": "We check the flex cable first and replace the panel only if truly needed."
+						},
+						{
+							"id": "tv-suara",
+							"name": "Picture but no sound",
+							"time": "1 to 2 days",
+							"note": "Usually the audio IC or a speaker solder joint."
+						}
+					]
+				},
+				{
+					"id": "dapur",
+					"name": "Rice cookers and irons",
+					"blurb": "The two things that come in most often. Thermostats and elements are always in the drawer.",
+					"photoAlt": "A technician hand holding tweezers over a circuit board",
+					"items": [
+						{
+							"id": "rc-panas",
+							"name": "Rice cooker does not heat",
+							"time": "1 to 2 days",
+							"note": "Thermostat or thermal fuse replacement."
+						},
+						{
+							"id": "rc-elemen",
+							"name": "Replace rice cooker heating element",
+							"time": "1 to 2 days",
+							"note": "Includes a 400 watt element."
+						},
+						{
+							"id": "st-elemen",
+							"name": "Iron does not heat",
+							"time": "1 day",
+							"note": "Element or cord replacement, you can wait."
+						},
+						{
+							"id": "st-uap",
+							"name": "Steam iron gives no steam",
+							"time": "1 to 2 days",
+							"note": "Scale cleaned out, small pump replaced if needed."
+						}
+					]
+				},
+				{
+					"id": "audio",
+					"name": "Speakers and audio",
+					"blurb": "Powered speakers, karaoke sets, and portable bluetooth.",
+					"photoAlt": "A green circuit board with traces and solder points",
+					"items": [
+						{
+							"id": "sp-pecah",
+							"name": "Distorted sound or hum",
+							"time": "2 to 3 days",
+							"note": "Usually a filter capacitor or a ground wire."
+						},
+						{
+							"id": "sp-mati",
+							"name": "One side dead or no power",
+							"time": "2 to 3 days",
+							"note": "Amplifier IC and fuse are checked."
+						},
+						{
+							"id": "sp-bt",
+							"name": "Bluetooth keeps dropping",
+							"time": "1 to 2 days",
+							"note": "Module and antenna are re-soldered."
+						},
+						{
+							"id": "sp-jack",
+							"name": "Volume knob and socket repair",
+							"time": "1 day",
+							"note": "Potentiometer cleaned, loose jack replaced."
+						}
+					]
+				},
+				{
+					"id": "kipas",
+					"name": "Fans",
+					"blurb": "Stand, wall, or desk fans. Motors are rewound right here.",
+					"photoAlt": "Electronic parts neatly laid out on a white table",
+					"items": [
+						{
+							"id": "kp-kapasitor",
+							"name": "Weak spin and squeaking",
+							"time": "1 day",
+							"note": "Capacitor replaced, bearings re-greased."
+						},
+						{
+							"id": "kp-belit",
+							"name": "Rewind the motor",
+							"time": "2 to 3 days",
+							"note": "New enamel wire, run for 1 hour before pickup."
+						},
+						{
+							"id": "kp-saklar",
+							"name": "Replace speed switch or timer",
+							"time": "1 day",
+							"note": "Tested on all three speeds after fitting."
+						}
+					]
+				},
+				{
+					"id": "rumah",
+					"name": "Home visits",
+					"blurb": "For big TVs or things too heavy to carry. The technician brings the parts drawer.",
+					"photoAlt": "A technician working over a circuit board",
+					"items": [
+						{
+							"id": "ph-z1",
+							"name": "Zone 1: Ngagel, Darmo, Gubeng, Wonokromo",
+							"time": "Same day if booked before 14.00",
+							"note": "Travel fee. The home check is free if we go ahead with the repair."
+						},
+						{
+							"id": "ph-z2",
+							"name": "Zone 2: Rungkut, Mulyosari, Kertajaya, Jemursari",
+							"time": "Tomorrow or the day after",
+							"note": "Zone 2 travel fee."
+						},
+						{
+							"id": "ph-z3",
+							"name": "Zone 3: Gunung Anyar, Tambaksari, Dukuh Kupang",
+							"time": "Schedule arranged by phone",
+							"note": "Zone 3 travel fee."
+						}
+					]
+				}
+			]
+		},
+		"plan": {
+			"title": "Visit plan",
+			"count": "{n} services chosen",
+			"from": "From",
+			"book": "Book",
+			"clear": "Clear selection"
+		},
+		"info": {
+			"label": "Shop info",
+			"title": "Before you come, see how long it takes and when it is quietest.",
+			"duration": {
+				"title": "How long a repair takes",
+				"lead": "Average working time through 2025, counted from the item being received to it being ready for pickup.",
+				"rows": [
+					"Rice cookers and irons",
+					"Fans",
+					"Dead TV",
+					"TV backlight",
+					"TV with lines on screen",
+					"Speakers and audio"
+				],
+				"range": "{min} to {max} days",
+				"legend": "Vermilion line: average"
+			},
+			"crowd": {
+				"title": "Busy hours",
+				"lead": "The darker the square, the busier it is. Come at a pale square if you want to be served without a queue.",
+				"tips": [
+					"Tuesday and Wednesday afternoons are quietest.",
+					"Saturday morning is full, so book first for a big TV.",
+					"Friday afternoon is busy with people collecting items."
+				],
+				"days": [
+					"Mon",
+					"Tue",
+					"Wed",
+					"Thu",
+					"Fri",
+					"Sat"
+				],
+				"level0": "Closed",
+				"level1": "Quiet",
+				"level2": "Fairly busy",
+				"level3": "Busy",
+				"level4": "Packed",
+				"quiet": "Quiet",
+				"busy": "Busy",
+				"alt": "Heat map of busy hours, Monday to Saturday, 8 to 17"
+			},
+			"area": {
+				"title": "Home visit area",
+				"alt": "Map of the home visit area in three zones around the shop",
+				"shop": "Shop",
+				"zones": [
+					{
+						"name": "Zone 1, up to 3 km",
+						"spots": [
+							"Ngagel",
+							"Darmo",
+							"Gubeng",
+							"Wonokromo"
+						]
+					},
+					{
+						"name": "Zone 2, 3 to 7 km",
+						"spots": [
+							"Rungkut",
+							"Mulyosari",
+							"Kertajaya",
+							"Jemursari"
+						]
+					},
+					{
+						"name": "Zone 3, 7 to 12 km",
+						"spots": [
+							"Gunung Anyar",
+							"Tambaksari",
+							"Dukuh Kupang"
+						]
+					}
+				],
+				"note": "Fees cover the round trip. The home check is free if we repair on site."
+			}
+		},
+		"gallery": {
+			"label": "Workbench",
+			"title": "What is on our benches this week",
+			"lead": "Move your cursor or swipe. These are the circuit boards we are measuring and soldering.",
+			"captions": [
+				{
+					"code": "M1",
+					"text": "An old computer board, voltage measured before the iron heats up.",
+					"alt": "A technician hand holding tweezers over a computer motherboard"
+				},
+				{
+					"code": "M2",
+					"text": "Opened up neatly, each screw laid out in order so it goes home in one piece.",
+					"alt": "Electronics taken apart on a white table with a red screwdriver"
+				},
+				{
+					"code": "M3",
+					"text": "Copper traces of a TV board, checked one by one.",
+					"alt": "Green copper traces on a circuit board seen at an angle"
+				},
+				{
+					"code": "M4",
+					"text": "The solder side, where hairline cracks like to hide.",
+					"alt": "Solder side of a green circuit board with metal dots"
+				}
+			]
+		},
+		"reviews": {
+			"label": "Reviews",
+			"title": "From customers whose items are back home",
+			"prev": "Previous review",
+			"next": "Next review",
+			"photoAlt": "Close view of a green circuit board",
+			"item": "Item",
+			"issue": "Fault",
+			"cost": "Cost",
+			"time": "Time",
+			"stamp": "Tested OK",
+			"items": [
+				{
+					"name": "Retno Widyastuti",
+					"area": "Darmo",
+					"item": "1.8 litre rice cooker",
+					"issue": "No heat, sticky thermostat",
+					"time": "1 day",
+					"quote": "I was ready to buy a new one. Pak Hasan opened it in front of me, showed me the sticky thermostat, replaced it, and it was ready the next morning. The first rice came out perfect."
+				},
+				{
+					"name": "Bagus Prakoso",
+					"area": "Gubeng",
+					"item": "43-inch LED TV",
+					"issue": "Dead, two swollen capacitors",
+					"time": "3 days",
+					"quote": "They sent photos on WhatsApp before starting, and I just replied yes. The TV is back on and the one-month warranty is written on the receipt."
+				},
+				{
+					"name": "Sulastri",
+					"area": "Wonokromo",
+					"item": "16-inch stand fan",
+					"issue": "Squeaks, weak spin",
+					"time": "1 day",
+					"quote": "It squeaked for two years and it was only a capacitor and dry bearings. Forty-five thousand rupiah, no extras made up."
+				},
+				{
+					"name": "Yohanes Tanuwijaya",
+					"area": "Rungkut",
+					"item": "12-inch karaoke speaker",
+					"issue": "Loud hum",
+					"time": "2 days",
+					"quote": "The hum is gone and the sound is even cleaner. They showed me the old filter capacitor, all bulged."
+				},
+				{
+					"name": "Dina Anggraini",
+					"area": "Mulyosari",
+					"item": "400 watt steam iron",
+					"issue": "Sparks when plugged in",
+					"time": "1 day",
+					"quote": "The cord was frayed at the base. They replaced it and tested it in front of me before wrapping it. I still ironed that afternoon."
+				}
+			]
+		},
+		"visit": {
+			"label": "Location and opening hours",
+			"title": "Drop by, or book first to skip the queue.",
+			"mapAlt": "Simple map: the shop on the south side of the main Ngagel road",
+			"street": "Jl. Ngagel Jaya Selatan",
+			"landmark": "Near the Ngagel junction",
+			"address": "Jl. Ngagel Jaya Selatan No. 41, Ngagel, Wonokromo, Surabaya 60246",
+			"phone": "Phone and WhatsApp 0812-5550-1241",
+			"hoursCaption": "Shop opening hours",
+			"hours": [
+				{
+					"day": "Monday to Friday",
+					"time": "08.30 to 17.00"
+				},
+				{
+					"day": "Saturday",
+					"time": "08.30 to 15.00"
+				},
+				{
+					"day": "Sunday",
+					"time": "Closed, home visits by phone"
+				}
+			],
+			"book": "Book a slot",
+			"wa": "Chat on WhatsApp",
+			"waDemo": "This is a demo. On a live site this button opens the shop WhatsApp."
+		},
+		"faq": {
+			"label": "FAQ",
+			"title": "What people ask before coming",
+			"items": [
+				{
+					"q": "Is there a fee to check what is wrong?",
+					"a": "No. The check and first measurements are free. We only open it up after you agree to the estimated cost. If you decide against it, the item goes home intact at no charge."
+				},
+				{
+					"q": "What if it costs more than estimated?",
+					"a": "We contact you again before adding any part. Nothing gets fitted without your approval."
+				},
+				{
+					"q": "What does the warranty cover?",
+					"a": "One month on the work and the parts we fit, written on the receipt. Other faults on the same item are not included."
+				},
+				{
+					"q": "What if my item cannot be repaired?",
+					"a": "No charge if we have not opened it. If we opened it with your approval and it turns out not to be worth repairing, you only pay a Rp 25.000 teardown fee."
+				},
+				{
+					"q": "How long can I leave an item after it is done?",
+					"a": "We keep it for 30 days at no charge. After that we call you before deciding anything."
+				},
+				{
+					"q": "Can you repair a big TV at home?",
+					"a": "Yes. Sets from 43 inches up are best checked at home. Pick your zone in the home visit section, travel fees start at Rp 15.000."
+				}
+			]
+		},
+		"book": {
+			"title": "Book a repair",
+			"submit": "Send booking",
+			"name": "Your name",
+			"phone": "Mobile or WhatsApp number",
+			"device": "Item to repair",
+			"mode": "How to repair",
+			"slot": "When will you come",
+			"note": "What is wrong",
+			"notePh": "Example: the TV suddenly died, a red light is on",
+			"devices": [
+				{
+					"value": "tv",
+					"label": "TV"
+				},
+				{
+					"value": "ricecooker",
+					"label": "Rice cooker"
+				},
+				{
+					"value": "setrika",
+					"label": "Iron"
+				},
+				{
+					"value": "speaker",
+					"label": "Speaker"
+				},
+				{
+					"value": "kipas",
+					"label": "Fan"
+				}
+			],
+			"modes": [
+				{
+					"value": "bengkel",
+					"label": "I will come to the shop"
+				},
+				{
+					"value": "rumah",
+					"label": "Technician comes to my home"
+				}
+			],
+			"slots": [
+				"Tomorrow morning, 08.30 to 12.00",
+				"Tomorrow afternoon, 13.00 to 17.00",
+				"Day after tomorrow morning, 08.30 to 12.00",
+				"Day after tomorrow afternoon, 13.00 to 17.00"
+			],
+			"toast": "Booking sent. We will confirm on WhatsApp.",
+			"doneTitle": "Booking recorded",
+			"doneText": "Thank you, {name}. We will contact you before the slot to confirm.",
+			"ticket": "Queue number",
+			"demoNote": "This is a demo: nothing is sent anywhere."
+		}
+	},
+	"auth": {
+		"backToSite": "Back to the website",
+		"demoNote": "Demo: the fields are pre-filled and nothing is sent.",
+		"login": {
+			"tag": "Staff door",
+			"title": "Is the iron hot yet? Sign in.",
+			"subtitle": "The admin panel for the owner and technicians of Hasan Elektronik.",
+			"remember": "Keep me signed in on this device",
+			"forgot": "Forgot your password?",
+			"submit": "Sign in to the admin desk",
+			"success": "Welcome back.",
+			"noAccount": "New technician?",
+			"register": "Create an account"
+		},
+		"register": {
+			"tag": "New account",
+			"title": "Add one more technician to the bench.",
+			"subtitle": "Fill in a few details. In this demo the account is active right away.",
+			"passwordHint": "At least 8 characters.",
+			"agree": "I agree that repair records are used for shop purposes",
+			"submit": "Sign up",
+			"success": "Account created. Happy working.",
+			"haveAccount": "Already have an account?",
+			"login": "Sign in"
+		},
+		"forgot": {
+			"tag": "Password",
+			"title": "Forgot your password? We will send a link.",
+			"subtitle": "Enter the email of your account.",
+			"submit": "Send link",
+			"sentTitle": "Link sent",
+			"sentText": "Check the inbox of {email}. The link is valid for 1 hour (demo: no email is sent).",
+			"back": "Back to sign in"
+		}
+	},
+	"manage": {
+		"summary": "Summary",
+		"editTitle": "Edit entry",
+		"deleteTitle": "Delete entry?",
+		"deleteText": "{name} will be removed from this list.",
+		"filterStatus": "Filter by status",
+		"all": "All"
+	},
+	"dashboard": {
+		"title": "Queue board",
+		"strip": "Today at a glance",
+		"board": "Workflow board",
+		"columns": [
+			"Received",
+			"In progress",
+			"Waiting",
+			"Done"
+		],
+		"days": [
+			"Mon",
+			"Tue",
+			"Wed",
+			"Thu",
+			"Fri",
+			"Sat",
+			"Sun"
+		],
+		"cats": [
+			"TV",
+			"Rice cooker",
+			"Small items",
+			"Home visits"
+		],
+		"moved": "Card moved.",
+		"kpi": {
+			"intake": "Received per hour",
+			"intakeAlt": "Bar chart of items received per hour, 8 to 17",
+			"wait": "Waiting time",
+			"days": "{n} days",
+			"waitAlt": "Line chart of waiting time over the last 14 days",
+			"done": "Done vs target",
+			"target": "Target 12 per day",
+			"doneAlt": "Progress ring: 9 of 12 done",
+			"value": "Transaction value",
+			"valueAlt": "Area chart of transaction value over the last 14 days"
+		},
+		"age": "{n} days",
+		"more": "+{n} more cards",
+		"weekly": "Weekly revenue",
+		"weeklyAlt": "Stacked bars of revenue per day by type of service",
+		"mix": "Item types",
+		"mixUnit": "items",
+		"mixAlt": "Donut of item type mix",
+		"heat": "Busy hours",
+		"heatAlt": "Heat map of items received per day and hour",
+		"heatCell": "{n} items",
+		"techs": "Repairs done per technician",
+		"back": "Back",
+		"next": "Forward",
+		"d": {
+			"id": "Repair no.",
+			"customer": "Customer",
+			"diagnosis": "Diagnosis",
+			"estimate": "Estimate",
+			"approval": "Approval",
+			"tech": "Technician",
+			"stage": "Stage"
+		}
+	},
+	"intake": {
+		"add": "New item received",
+		"col": {
+			"id": "Ticket no.",
+			"customer": "Customer",
+			"device": "Item",
+			"complaint": "Complaint",
+			"accessories": "Accessories",
+			"photos": "Photos",
+			"date": "Received",
+			"status": "Status"
+		},
+		"f": {
+			"brand": "Brand",
+			"spec": "Size or type"
+		},
+		"sum": {
+			"week": "Received, 7 days",
+			"weekAlt": "Bars of items received over the last 7 days",
+			"types": "Item types",
+			"complete": "Accessories recorded",
+			"completeAlt": "Ring showing the share of items with accessories recorded",
+			"completeText": "{n} of {total} items arrived with accessories."
+		}
+	},
+	"repairs": {
+		"add": "Record diagnosis",
+		"col": {
+			"id": "Repair no.",
+			"device": "Item",
+			"diagnosis": "Component diagnosis",
+			"estimate": "Estimate",
+			"approval": "Approval",
+			"status": "Status",
+			"tech": "Technician"
+		},
+		"sum": {
+			"stage": "Work stage",
+			"money": "Estimated cost",
+			"load": "Technician load"
+		}
+	},
+	"parts": {
+		"add": "Add component",
+		"col": {
+			"id": "Code",
+			"name": "Component",
+			"category": "Category",
+			"stock": "Stock / minimum",
+			"price": "Purchase price",
+			"drawer": "Drawer"
+		},
+		"low": "Low",
+		"f": {
+			"min": "Minimum stock"
+		},
+		"sum": {
+			"low": "Low stock",
+			"none": "All stock is fine.",
+			"value": "Stock value by category",
+			"health": "Healthy stock",
+			"healthAlt": "Ring showing the share of components above minimum stock",
+			"healthText": "{n} components below minimum"
+		}
+	},
+	"callouts": {
+		"add": "Schedule a visit",
+		"col": {
+			"id": "No.",
+			"customer": "Customer",
+			"item": "Item",
+			"at": "Schedule",
+			"fee": "Travel",
+			"tech": "Technician",
+			"status": "Status"
+		},
+		"f": {
+			"address": "Address",
+			"zone": "Zone"
+		},
+		"sum": {
+			"week": "Technician schedule, 7 days",
+			"weekAlt": "Table of visits per technician for the next 7 days",
+			"zones": "Travel fees by zone",
+			"done": "Visits completed",
+			"doneAlt": "Ring showing the share of completed visits",
+			"doneText": "{n} visits completed."
+		}
+	},
+	"notes": {
+		"add": "Create receipt",
+		"col": {
+			"id": "Receipt no.",
+			"customer": "Customer",
+			"item": "Item",
+			"labor": "Labour",
+			"parts": "Parts",
+			"total": "Total",
+			"warranty": "Warranty until",
+			"status": "Status"
+		},
+		"sum": {
+			"warranty": "Active warranty",
+			"warrantyAlt": "Ring showing the share of receipts still under warranty",
+			"warrantyText": "{n} receipts still under warranty.",
+			"mix": "Labour and parts",
+			"stale": "Not collected",
+			"staleText": "Worth {total} waiting on the shelf."
+		}
+	}
+}
